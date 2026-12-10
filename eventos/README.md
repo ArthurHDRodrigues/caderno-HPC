@@ -7,8 +7,8 @@
 ## LATAM
 
 * [Carla](https://carlaconference.org/)
- * 27/9 até 1/10
- * Bogotá, Colombia
+  * 27/9 até 1/10
+  * Bogotá, Colombia
 * [ERAD-SP](https://erad-sp.github.io/)
 
 
